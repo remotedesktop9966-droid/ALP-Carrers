@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Job Description – Internal Audit Manager | A L P & Co.</title>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet"/>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --ink:      #1a1a1a;
+    --charcoal: #2c2c2c;
+    --burgundy: #6b1a25;
+    --muted:    #555;
+    --lighter:  #888;
+    --bg:       #f7f6f4;
+    --surface:  #f0eeeb;
+    --border:   #d5d0ca;
+    --white:    #ffffff;
+  }
+
+  body {
+    font-family: 'Source Sans 3', sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 14.5px;
+    line-height: 1.75;
+  }
+
+  .page {
+    max-width: 880px;
+    margin: 36px auto 60px;
+    background: var(--white);
+    box-shadow: 0 2px 28px rgba(0,0,0,0.10);
+  }
+
+  /* ── FIRM BAR ───────────────────────────────────── */
+  .firm-bar {
+    background: var(--charcoal);
+    padding: 20px 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-bottom: 5px solid var(--burgundy);
+  }
+  .firm-name {
+    font-family: 'EB Garamond', serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--white);
+    letter-spacing: 0.04em;
+  }
+  .firm-sub {
+    font-size: 12.5px;
+    color: #bbb;
+    margin-top: 3px;
+    letter-spacing: 0.02em;
+  }
+  .firm-ref {
+    text-align: right;
+    font-size: 11.5px;
+    color: #aaa;
+    line-height: 1.6;
+  }
+  .firm-ref strong { color: #ddd; font-size: 12px; }
+
+  /* ── TITLE BLOCK ────────────────────────────────── */
+  .title-block {
+    padding: 36px 48px 28px;
+    border-bottom: 1px solid var(--border);
+  }
+  .doc-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    color: var(--burgundy);
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+  .role-title {
+    font-family: 'EB Garamond', serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--charcoal);
+    line-height: 1.2;
+    margin-bottom: 8px;
+  }
+  .role-sub {
+    font-size: 15px;
+    color: var(--muted);
+    font-style: italic;
+    margin-bottom: 20px;
+  }
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 4px;
+  }
+  .tag {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--burgundy);
+    padding: 4px 14px;
+    font-size: 12.5px;
+    color: var(--charcoal);
+    font-weight: 600;
+  }
+
+  /* ── BODY ───────────────────────────────────────── */
+  .body-wrap { padding: 0 48px 48px; }
+
+  /* ── OVERVIEW TABLE ─────────────────────────────── */
+  .overview-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 28px 0 0;
+  }
+  .overview-table tr { border-bottom: 1px solid var(--border); }
+  .overview-table tr:first-child { border-top: 2px solid var(--charcoal); }
+  .overview-table tr:last-child  { border-bottom: 2px solid var(--charcoal); }
+  .overview-table td {
+    padding: 9px 14px;
+    font-size: 13.5px;
+    vertical-align: top;
+  }
+  .overview-table td:first-child {
+    width: 34%;
+    font-weight: 700;
+    color: var(--charcoal);
+    background: var(--surface);
+  }
+  .overview-table td:last-child { color: var(--ink); }
+
+  .salary-highlight {
+    background: var(--burgundy) !important;
+    color: var(--white) !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.02em;
+  }
+  .salary-val {
+    background: #fdf8f8 !important;
+    color: var(--burgundy) !important;
+    font-weight: 700 !important;
+    font-size: 15px !important;
+  }
+
+  /* ── SECTION HEADINGS ───────────────────────────── */
+  .section {
+    margin-top: 34px;
+  }
+  .section-head {
+    background: var(--charcoal);
+    color: var(--white);
+    font-family: 'EB Garamond', serif;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 8px 16px;
+    margin-bottom: 16px;
+    border-left: 5px solid var(--burgundy);
+  }
+
+  .sub-head {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--burgundy);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin: 18px 0 8px;
+    padding-bottom: 4px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  p.body-para {
+    font-size: 14px;
+    color: var(--ink);
+    line-height: 1.78;
+    text-align: justify;
+    margin-bottom: 10px;
+  }
+
+  ul.jd-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  ul.jd-list li {
+    padding: 5px 0 5px 22px;
+    position: relative;
+    font-size: 13.5px;
+    color: var(--ink);
+    line-height: 1.65;
+    border-bottom: 1px dotted #e5e2de;
+  }
+  ul.jd-list li:last-child { border-bottom: none; }
+  ul.jd-list li::before {
+    content: "–";
+    position: absolute;
+    left: 4px;
+    color: var(--burgundy);
+    font-weight: 700;
+  }
+
+  /* ── APPLY BOX ──────────────────────────────────── */
+  .apply-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--burgundy);
+    padding: 22px 26px;
+    margin-top: 14px;
+  }
+  .apply-box .firm-big {
+    font-family: 'EB Garamond', serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--charcoal);
+    margin-bottom: 10px;
+  }
+  .apply-row {
+    display: flex;
+    gap: 8px;
+    font-size: 13.5px;
+    padding: 3px 0;
+  }
+  .apply-row span:first-child {
+    font-weight: 700;
+    color: var(--charcoal);
+    min-width: 90px;
+  }
+  .apply-row span:last-child { color: var(--ink); }
+
+  /* ── FOOTER ─────────────────────────────────────── */
+  .footer {
+    background: var(--charcoal);
+    border-top: 4px solid var(--burgundy);
+    padding: 14px 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 40px;
+  }
+  .footer-left {
+    font-size: 11.5px;
+    color: #aaa;
+    line-height: 1.6;
+  }
+  .footer-right {
+    font-size: 11px;
+    color: #888;
+    font-style: italic;
+    text-align: right;
+  }
+
+  .disclaimer {
+    font-size: 11.5px;
+    color: var(--lighter);
+    font-style: italic;
+    text-align: center;
+    padding: 16px 48px 0;
+    line-height: 1.6;
+  }
+
+  @media print {
+    body { background: white; }
+    .page { box-shadow: none; margin: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- FIRM BAR -->
+  <div class="firm-bar">
+    <div>
+      <div class="firm-name">A&nbsp;L&nbsp;P&nbsp;&amp;&nbsp;Co.</div>
+      <div class="firm-sub">Chartered Accountants &nbsp;|&nbsp; ICAI Firm Reg. No. 022142S</div>
+      <div class="firm-sub">Head Office: Bengaluru &nbsp;|&nbsp; Branch: Nellore</div>
+    </div>
+    <div class="firm-ref">
+      <strong>JOB DESCRIPTION</strong><br/>
+      Ref: ALP/JD/IA/GHA/2025<br/>
+      Issued: 2025
+    </div>
+  </div>
+
+  <!-- TITLE BLOCK -->
+  <div class="title-block">
+    <div class="doc-label">Career Opportunity &mdash; Onsite, Ghana</div>
+    <div class="role-title">Internal Audit Manager<br/>Senior Internal Auditor</div>
+    <div class="role-sub">Risk-Based Internal Audit &nbsp;&bull;&nbsp; FMCG / Manufacturing &nbsp;&bull;&nbsp; West Africa</div>
+    <div class="tags">
+      <div class="tag">&#128205; Ghana &ndash; Onsite</div>
+      <div class="tag">&#128197; Full-Time | Long-Term</div>
+      <div class="tag">&#127891; CA Inter / B.Com + MBA (Finance)</div>
+      <div class="tag">&#9200; 6+ Years Experience</div>
+      <div class="tag">&#128176; USD 1,500 &ndash; 1,800 / Month</div>
+    </div>
+  </div>
+
+  <!-- BODY -->
+  <div class="body-wrap">
+
+    <!-- OVERVIEW -->
+    <div class="section">
+      <div class="section-head">1. &nbsp;Position Overview</div>
+      <table class="overview-table">
+        <tr><td>Position Title</td><td>Internal Audit Manager / Senior Internal Auditor</td></tr>
+        <tr><td>Location</td><td>Ghana &nbsp;(Onsite &ndash; Relocation Supported)</td></tr>
+        <tr><td>Engagement Type</td><td>Full-Time | Permanent / Long-Term Contract</td></tr>
+        <tr><td>Reporting To</td><td>Chief Financial Officer (CFO) / Audit Committee</td></tr>
+        <tr><td>Experience Required</td><td>Minimum 6 Years in Internal / External Audit</td></tr>
+        <tr><td>Qualification</td><td>CA Inter &nbsp;<strong>or</strong>&nbsp; B.Com + MBA (Finance) with relevant experience</td></tr>
+        <tr><td>Industry Preference</td><td>FMCG / Beverages / Manufacturing / Logistics</td></tr>
+        <tr><td>ERP / Software</td><td>SAP / Sage / Tally ERP &ndash; Any one mandatory</td></tr>
+        <tr><td>Notice Period</td><td>Immediate to 30 Days Preferred</td></tr>
+        <tr class="salary-highlight salary-val"><td class="salary-highlight">Salary (Monthly)</td><td class="salary-val">USD 1,500 &ndash; USD 1,800 &nbsp;(Tax-Free, Onsite Package)</td></tr>
+      </table>
+    </div>
+
+    <!-- ABOUT -->
+    <div class="section">
+      <div class="section-head">2. &nbsp;About the Role</div>
+      <p class="body-para">A L P &amp; Co., Chartered Accountants is engaged in providing comprehensive internal audit, forensic audit, and business advisory services to clients across multiple jurisdictions, including West Africa. We are currently sourcing a senior internal audit professional to be based onsite at our client's premises in Ghana — an established FMCG / beverages manufacturing organisation with multi-currency operations.</p>
+      <p class="body-para">The incumbent will independently plan, direct, and execute risk-based internal audit engagements, evaluate the adequacy of internal controls across procurement, payroll, inventory, treasury, and revenue cycles, and deliver actionable recommendations to strengthen governance, risk management, and statutory compliance across the client's operations.</p>
+    </div>
+
+    <!-- RESPONSIBILITIES -->
+    <div class="section">
+      <div class="section-head">3. &nbsp;Key Responsibilities</div>
+
+      <div class="sub-head">A. &nbsp;Audit Planning &amp; Execution</div>
+      <ul class="jd-list">
+        <li>Develop and implement a risk-based Annual Audit Plan aligned with the organisation's strategic objectives and risk profile.</li>
+        <li>Plan and execute operational, financial, compliance, and investigative audit engagements from initiation to final closure.</li>
+        <li>Prepare detailed audit programmes, risk and control matrices (RCMs), and working papers in accordance with IIA Standards.</li>
+        <li>Conduct process walkthroughs, control testing, and substantive procedures across procurement, payroll, inventory, treasury, fixed assets, and revenue cycles.</li>
+        <li>Perform GR/IR reviews, vendor invoice verifications, import purchase cost verifications, and stock reconciliations as part of audit scope.</li>
+      </ul>
+
+      <div class="sub-head">B. &nbsp;Findings, Reporting &amp; Follow-up</div>
+      <ul class="jd-list">
+        <li>Document audit findings with clear root-cause analysis, risk ratings, and prioritised management recommendations.</li>
+        <li>Draft comprehensive internal audit reports and management letters for the CFO and Audit Committee.</li>
+        <li>Track management action plans and monitor timely implementation of agreed audit recommendations.</li>
+        <li>Prepare periodic MIS, audit status dashboards, customer and vendor ageing reports, and executive summaries for leadership review.</li>
+      </ul>
+
+      <div class="sub-head">C. &nbsp;Inventory, Payroll &amp; Treasury Controls</div>
+      <ul class="jd-list">
+        <li>Audit inventory control processes including RM, PM, and FG stock movements, stock ageing analysis, and warehouse reconciliations.</li>
+        <li>Review payroll preparation, commission calculations, and statutory payroll deductions for accuracy and compliance.</li>
+        <li>Assess treasury management procedures including bank reconciliations, foreign supplier payments (USD / EUR), and daily bank payment updates.</li>
+        <li>Review cash and fund flow statements, and evaluate adequacy of daily cash book and bank book maintenance.</li>
+      </ul>
+
+      <div class="sub-head">D. &nbsp;Accounts Receivable &amp; Payable Audit</div>
+      <ul class="jd-list">
+        <li>Audit AR control processes — verify timely collections, follow-up mechanisms with sales teams, and book-to-customer reconciliations.</li>
+        <li>Audit AP control processes — review supplier ledger reconciliations, debit/credit notes, and book-to-supplier reconciliations.</li>
+        <li>Examine intercompany accounts and multi-currency ledger balances for accuracy and completeness.</li>
+        <li>Prepare and review trial balance, vendor ageing, customer ageing, and GL-to-sub-ledger reconciliation reports on a monthly basis.</li>
+      </ul>
+
+      <div class="sub-head">E. &nbsp;Forensic &amp; Special Investigations</div>
+      <ul class="jd-list">
+        <li>Conduct forensic reviews and special investigations in cases of suspected fraud, misappropriation, or financial irregularities.</li>
+        <li>Apply data analytics techniques including Benford's Law, duplicate payment detection, threshold avoidance testing, and stock ageing analysis.</li>
+        <li>Prepare investigation reports with findings, evidence schedules, and recommended corrective and preventive actions.</li>
+      </ul>
+
+      <div class="sub-head">F. &nbsp;Statutory &amp; Regulatory Compliance</div>
+      <ul class="jd-list">
+        <li>Review compliance with applicable laws including Ghana Revenue Authority (GRA) requirements, NRCD 54, Companies Act (Act 179), and IFRS / IFRS for SMEs.</li>
+        <li>Assess VAT, withholding tax, and import duty computations and timely filing compliance.</li>
+        <li>Liaise with external auditors, tax authorities, and regulatory bodies as required.</li>
+      </ul>
+
+      <div class="sub-head">G. &nbsp;Team Leadership &amp; Stakeholder Management</div>
+      <ul class="jd-list">
+        <li>Lead, supervise, and mentor junior audit staff and co-sourced team members during engagements.</li>
+        <li>Coordinate with process owners, factory managers, and department heads to gather information and validate findings.</li>
+        <li>Report directly to the CFO and present audit results to the Audit Committee with clarity and professionalism.</li>
+      </ul>
+    </div>
+
+    <!-- QUALIFICATIONS -->
+    <div class="section">
+      <div class="section-head">4. &nbsp;Qualifications &amp; Experience</div>
+
+      <div class="sub-head">Educational Qualification</div>
+      <ul class="jd-list">
+        <li>CA Inter (Chartered Accountancy — Intermediate level) with relevant audit / finance experience — accepted.</li>
+        <li>B.Com (Bachelor of Commerce) + MBA with specialisation in Finance, with relevant experience — accepted.</li>
+      </ul>
+
+      <div class="sub-head">Experience Requirements</div>
+      <ul class="jd-list">
+        <li>Minimum 6 years of progressive experience in internal audit, external audit, or accounts &amp; finance with a strong internal audit component.</li>
+        <li>At least 3 years of experience in a supervisory or lead audit capacity.</li>
+        <li>Prior hands-on experience in FMCG, beverages, or manufacturing industry — strongly preferred.</li>
+        <li>Demonstrated experience working in cross-border / multi-currency environments (Africa exposure is a distinct advantage).</li>
+        <li>Experience with SAP (FI / MM), Sage, or Tally ERP — at least one is mandatory.</li>
+      </ul>
+    </div>
+
+    <!-- TECHNICAL -->
+    <div class="section">
+      <div class="section-head">5. &nbsp;Technical Competencies</div>
+
+      <div class="sub-head">Standards &amp; Frameworks</div>
+      <ul class="jd-list">
+        <li>IIA International Standards for the Professional Practice of Internal Auditing.</li>
+        <li>IFRS / IFRS for SMEs; COSO Internal Control — Integrated Framework 2013.</li>
+        <li>Ghana-specific regulatory frameworks: NRCD 54, GRA requirements, Companies Act (Act 179).</li>
+      </ul>
+
+      <div class="sub-head">Tools &amp; Technology</div>
+      <ul class="jd-list">
+        <li>Advanced MS Excel — Pivot Tables, VLOOKUP, HLOOKUP, SUMIFS, Charts — mandatory.</li>
+        <li>SAP 4HANA (FI / MM modules), Sage 300, or Tally ERP — mandatory (at least one).</li>
+        <li>Exposure to data analytics tools such as IDEA, ACL, or Power BI — an advantage.</li>
+      </ul>
+
+      <div class="sub-head">Reporting &amp; Communication</div>
+      <ul class="jd-list">
+        <li>Excellent verbal and written communication skills in English — mandatory.</li>
+        <li>Ability to prepare MIS reports, budgets, cost accounting analyses, and board-level presentations.</li>
+      </ul>
+    </div>
+
+    <!-- PERSONAL -->
+    <div class="section">
+      <div class="section-head">6. &nbsp;Personal Attributes</div>
+      <ul class="jd-list">
+        <li>Highest standards of professional integrity, independence, and objectivity.</li>
+        <li>Strong analytical and critical thinking skills with meticulous attention to detail.</li>
+        <li>Ability to manage multiple assignments concurrently and deliver within tight deadlines.</li>
+        <li>Proactive, self-driven professional comfortable working in a cross-cultural African environment.</li>
+        <li>Strong interpersonal skills; able to engage credibly with stakeholders at all organisational levels including CFO and factory managers.</li>
+        <li>Willingness to relocate and be based onsite in Ghana for the full duration of the engagement.</li>
+        <li>Valid passport; no objection to long-term international posting.</li>
+      </ul>
+    </div>
+
+    <!-- COMPENSATION -->
+    <div class="section">
+      <div class="section-head">7. &nbsp;Compensation &amp; Benefits</div>
+      <ul class="jd-list">
+        <li><strong>Monthly Salary: USD 1,500 – USD 1,800</strong> (tax-free onsite package, commensurate with experience).</li>
+        <li>Relocation support and onsite accommodation assistance provided.</li>
+        <li>Exposure to international and cross-border internal audit engagements.</li>
+        <li>Professional development support including CPE / CPD programmes.</li>
+        <li>Performance-linked incentives based on engagement quality and outcomes.</li>
+      </ul>
+    </div>
+
+    <!-- HOW TO APPLY -->
+    <div class="section">
+      <div class="section-head">8. &nbsp;How to Apply</div>
+      <p class="body-para">Interested candidates are requested to forward their updated curriculum vitae along with a brief cover letter indicating current location, availability, and salary expectations to:</p>
+      <div class="apply-box">
+        <div class="firm-big">A&nbsp;L&nbsp;P&nbsp;&amp;&nbsp;Co., Chartered Accountants</div>
+        <div class="apply-row"><span>ICAI Reg.:</span><span>022142S</span></div>
+        <div class="apply-row"><span>Email:</span><span>info@alpca.in &nbsp;|&nbsp; tharun@alpca.in</span></div>
+        <div class="apply-row"><span>Subject:</span><span>Application – Internal Audit Manager | Ghana Engagement</span></div>
+        <div class="apply-row"><span>Head Office:</span><span>Bengaluru, Karnataka, India</span></div>
+        <div class="apply-row"><span>Branch:</span><span>Nellore, Andhra Pradesh, India</span></div>
+      </div>
+    </div>
+
+    <p class="disclaimer">Only shortlisted candidates will be contacted for further evaluation. A L P &amp; Co. is an equal opportunity professional services firm.<br/>
+    This document is confidential and intended solely for prospective candidates. Contents must not be reproduced without prior written consent.</p>
+
+  </div><!-- /body-wrap -->
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <div class="footer-left">
+      A L P &amp; Co., Chartered Accountants<br/>
+      ICAI Firm Reg. No. 022142S &nbsp;|&nbsp; Bengaluru &amp; Nellore
+    </div>
+    <div class="footer-right">
+      Ref: ALP/JD/IA/GHA/2025<br/>
+      info@alpca.in &nbsp;|&nbsp; tharun@alpca.in
+    </div>
+  </div>
+
+</div><!-- /page -->
+</body>
+</html>
